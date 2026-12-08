@@ -105,5 +105,5 @@ DeepShield/
 
 👤 Author
 
-**Kruthika L Gowda** — CSE (Cybersecurity)  
+Nitin yadav
 *NVIDIA AI GPU Summer Internship Capstone Project*
